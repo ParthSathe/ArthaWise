@@ -1,25 +1,26 @@
-# ArthaWise — Personal Expense Tracker
+# ArthaWise – Personal Expense Tracker
 
-**Problem:** Students and early-career professionals need a simple way to understand where their money goes.
+**ArthaWise** is a personal finance management project designed to help users track their income, expenses, and daily transactions efficiently.
 
-**Features:** Account registration/login/logout, password hashing, private transactions per account, income/expense entry with editable amount, category dropdowns for expenses and income, custom category support, balance summary, transaction history and delete.
+### Features
+- Manage daily income and expenses.
+- Track total income, expenses, and account balance.
+- Organize transactions by categories.
+- View transaction history.
+- User-friendly and responsive interface.
+- Emerald + Lime themed dashboard.
 
-**Stack:** Python, Flask, SQLite, HTML, CSS, Jinja.
+### Technologies & Skills
+- **Python** – Application programming and logic.
+- **MySQL** – Database management and SQL queries.
+- **HTML** – Web page structure.
+- **CSS** – Styling and user interface design.
 
-**Run:** `python -m venv .venv` → activate environment → `pip install -r requirements.txt` → `python app.py` → open http://127.0.0.1:5000/register.
+### Project Objective
+To develop a simple and user-friendly expense tracking system that helps users monitor their spending habits and manage their personal finances effectively.
 
-**Interview story:** I built a Flask application with user authentication and a relational transaction table. Each transaction is linked to its owner. SQL aggregate queries calculate income, expenses and balance.
-
-**Production improvements:** CSRF protection, rate limiting, secure cookie configuration, environment-based secret key, tests and CSV export.
-
-
-## Visual theme
-This project uses a distinct **Emerald + Lime** dark interface theme for its dashboard, login, and registration pages.
-
-
-**Amount entry:** Type any positive amount directly into the Amount field (decimals supported, e.g. 125.50). No preset amount options are used.
-
-**Categories:** Choose from common expense categories (Food & Dining, Groceries, Transport, Shopping, Bills & Utilities, Rent, Health & Medical, Education, Entertainment, Travel, Personal Care, Subscriptions, Gifts & Donations) or income categories (Salary, Freelance, Business, Investment, Gift, Refund). Select Other to enter a custom category. The list changes when you switch between Expense and Income.
-
-
-**Brand identity:** ArthaWise uses a custom logo on the login/registration screen and a compact logo + project name in the dashboard header.
+### Future Improvements
+- Monthly expense reports.
+- Data visualization and spending analysis.
+- Export transaction reports.
+- Additional financial management features.
