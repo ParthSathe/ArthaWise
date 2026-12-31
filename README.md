@@ -15,6 +15,7 @@
 - **MySQL** – Database management and SQL queries.
 - **HTML** – Web page structure.
 - **CSS** – Styling and user interface design.
+- **Flask** - A lightweight Python web framework used to handle application routing, user authentication, sessions, and backend functionality.
 
 ### Project Objective
 To develop a simple and user-friendly expense tracking system that helps users monitor their spending habits and manage their personal finances effectively.
